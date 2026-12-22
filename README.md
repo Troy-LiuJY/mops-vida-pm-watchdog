@@ -20,4 +20,4 @@ Press release: <https://family.pconline.com.cn/1040/10406965.html>
 
 Documentation: [docs](docs)
 
-Online Client: <https://nicelabs.github.io/mops-vida-pm-watchdog>
+Online Client: <https://troy-liujy.github.io/mops-vida-pm-watchdog/>
